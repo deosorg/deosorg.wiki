@@ -1,1 +1,1 @@
-# Configuration
+### [up](https://github.com/libdeos/deoscore/wiki/DeOS)
