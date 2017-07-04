@@ -1,5 +1,5 @@
 # [`Configuration`](https://github.com/libdeos/deoscore/wiki/Configuration)
-# [`Release Schedule`](https://github.com/libdeos/deoscore/wiki/Release-Schedule)
-# [`Specification`](https://github.com/libdeos/deoscore/wiki/Specification)
 # [`Drivers`](https://github.com/libdeos/deoscore/wiki/Drivers)
 # [`Interfaces`](https://github.com/libdeos/deoscore/wiki/Interfaces)
+# [`Release Schedule`](https://github.com/libdeos/deoscore/wiki/Release-Schedule)
+# [`Specification`](https://github.com/libdeos/deoscore/wiki/Specification)
