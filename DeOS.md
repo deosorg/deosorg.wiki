@@ -1,3 +1,4 @@
+# [`Commands`](https://github.com/libdeos/deoscore/wiki/Commands)
 # [`Configuration`](https://github.com/libdeos/deoscore/wiki/Configuration)
 # [`Drivers`](https://github.com/libdeos/deoscore/wiki/Drivers)
 # [`Interfaces`](https://github.com/libdeos/deoscore/wiki/Interfaces)
