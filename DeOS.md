@@ -6,3 +6,4 @@
 ## [`Filesystem`](https://github.com/libdeos/deoscore/wiki/Filesystem)
 ## [`Interfaces`](https://github.com/libdeos/deoscore/wiki/Interfaces)
 ## [`Languages`](https://github.com/libdeos/deoscore/wiki/Languages)
+## [`Layers`](https://github.com/libdeos/deoscore/wiki/Layers)
