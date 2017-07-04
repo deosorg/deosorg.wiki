@@ -1,1 +1,1 @@
-### [up](https://github.com/libdeos/deoscore/wiki/DeOS)
+### [up](https://github.com/libdeos/deoscore/wiki/Δ)
